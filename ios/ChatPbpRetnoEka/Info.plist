@@ -49,6 +49,18 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<key>LSApplicationCategoryType</key>
+	<string></string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>App membutuhkan akses foto untuk mengupload gambar.
+App membutuhkan akses foto untuk mengupload gambar.
+</string>
+	<key>NSCameraUsageDescription</key>
+	<string>App membutuhkan akses kamera.
+</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Aplikasi memerlukan izin untuk menyimpan gambar.
+</string>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
 </dict>
